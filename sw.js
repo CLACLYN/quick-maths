@@ -1,6 +1,6 @@
 // Saves the app on the device so it works with no internet.
 // Change the version name whenever you change a file, so phones pick up the new copy.
-const CACHE = 'quick-maths-v2';
+const CACHE = 'quick-maths-v3';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
